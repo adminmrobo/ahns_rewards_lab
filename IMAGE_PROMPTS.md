@@ -75,3 +75,15 @@ Characters (use the attached reference sheets exactly, keep outfits and colors):
 Height ratio professor 1.00, Haru 0.90, robot 0.72, fly 0.41. Do not mirror the Professor or Haru.
 Background mostly bright and airy, clean readable composition. No text, no letters, no numbers, no logos, no UI.
 ```
+
+## 07_aihub_bone_guard — 일하는 예순, 허리뼈가 먼저 말한다
+
+장면(한국어): 픽셀아트 표지: 공장 작업대 옆에서 박사가 허리뼈 그림이 뜬 화면을 가리키고, 조수 하루가 작업 환경 카드를 들고, 주판봇이 정확도 계기판을 보며 놀라고, 초파리 연구원이 혼동 행렬 표를 돋보기로 보는 장면
+
+```
+Detailed 16-bit SNES-era RPG pixel art, drawn natively at 1600 px wide or more with small dense pixels (fine detail on faces, hands and props), wide 16:9 hero illustration.
+Scene: a bright, clean factory corner with a sturdy workbench and an ergonomic tool rack; a large holographic panel shows a simple stack of lumbar vertebrae with the top one highlighted, and a four-light vertical signal (green, amber, orange, red) beside it glows amber.
+Characters (use the attached reference sheets exactly, keep outfits and colors): the Professor (gray-white swept-back hair, teal square glasses, white lab coat over black vest) pointing at the vertebrae panel; assistant Haru (long pink hair in two buns with navy streaks, lavender hoodie under lab coat) holding four small work-profile cards; the Abacus Bot (boxy beige robot, green pixel-eye screen, wooden abacus, tank treads) looking surprised at a gauge; the small Fruit Fly researcher (red compound eyes, white coat, magnifying glass) hovering over a small 2×2 grid chart, looking skeptical.
+Height ratio professor 1.00, Haru 0.90, robot 0.72, fly 0.41. Do not mirror the Professor or Haru.
+Background mostly bright and airy, clean readable composition. No text, no letters, no numbers, no logos, no UI.
+```

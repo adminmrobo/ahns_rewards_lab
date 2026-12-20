@@ -29,6 +29,7 @@ ahns_rewards_lab/
 | 04 | 2016.11 생생임산물 가격정보 활용 아이디어 공모전 | 한국임업진흥원 원장상 | [밤값이 뛰면 농가 휴대폰이 먼저 운다](https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/) | 첫 화면 차트, 이동평균 알림, 검색어 시차 상관 |
 | 05 | 2018.07 공공성 기반 지식재산 서비스 공모전 우수상 | 서울시립대 총장상 | [그 특허, 정말 등록됐나요?](https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/) | 특허 소식의 기댓값, Fact-Check(자카드), 누적 초과수익률, 사과 봇 MVP |
 | 06 | 2021.11 제3회 빅데이터·인공지능 스타트업 특별상 | 한국가스공사 | [차가운 LNG, 새는 김을 언제 다시 얼릴까](https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/) | 가격 시나리오, 비용 함수의 꼭짓점, 성수기·비수기 최적화 |
+| 07 | 2023.12 AI허브 안심존 데이터 활용 경진대회 우수상 | 한국지능정보사회진흥원 | [일하는 예순, 허리뼈가 먼저 말한다](https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/) | 작업 환경별 위험 단계, 근접 이웃 분류, 혼동 행렬과 기준선, 좌표 임계점 (진단 도구 아님) |
 
 ## 원칙
 
