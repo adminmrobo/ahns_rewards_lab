@@ -426,7 +426,7 @@ ahns_rewards_lab/
 
 # Phòng thí nghiệm giải thưởng (ahns_rewards_lab)
 
-**Thử nghiệm lại từng sản phẩm đã đoạt giải cùng các thành viên phòng thí nghiệm** — Tuyển tập giải thích các tác phẩm của (주)M-Robo đã đoạt giải tại hackathon, cuộc thi và thi đấu dữ liệu, được tái hiện dưới dạng thí nghiệm sinh động với Tiến sĩ · trợ lý Haru · Nhà nghiên cứu Ruồi giấm · AbaBot.
+**Thử nghiệm lại từng tác phẩm đoạt giải cùng các thành viên phòng thí nghiệm** — Đây là bộ sưu tập giải thích các tác phẩm của M-Robo Co., Ltd. từng đoạt giải tại hackathon·cuộc thi ý tưởng·cuộc thi dữ liệu, được giải lại bằng các thí nghiệm sống động cùng Tiến sĩ · trợ lý Haru · Nhà nghiên cứu Ruồi giấm · AbaBot.
 
 ▶ Danh sách: https://adminmrobo.github.io/ahns_rewards_lab/index.vi.html
 ▶ Portfolio: https://www.ahnboat.xyz/#/portfolio
@@ -470,7 +470,7 @@ ahns_rewards_lab/
 
 | Số | Giải thưởng | Đơn vị tổ chức·tên giải | Phòng thí nghiệm | Nội dung |
 |---|---|---|---|---|
-| 01 | 2016.10 Gyeonggi-do Big Data Startup, Business Category Award | Tỉnh Gyeonggi | [Đáng tin, dễ, nhanh, miễn phí](https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/) | Hai loại thông tin, thu thập·làm sạch·phân tích, Market-Bot (thị phần·HHI), phễu thị trường |
+| 01 | 2016.10 경기도 빅데이터 스타트업 비즈니스 부문 수상 | Tỉnh Gyeonggi | [Đáng tin, dễ, nhanh, miễn phí](https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/) | Hai loại thông tin, thu thập·làm sạch·phân tích, Market-Bot (thị phần·HHI), phễu thị trường |
 | 02 | 2016.11 스마트그리드 해커톤 장려상 | Giải Viện trưởng Cơ quan Thúc đẩy Thông tin hóa Hàn Quốc | [Bảo mật không phải là 'học' mà là 'điểm'](https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/) | Điểm tiếp xúc phía người dùng, checklist điểm bảo mật, tổn thất kỳ vọng và mức giảm |
 | 03 | 2016.11 핀테크 금융API 해커톤 장려상 | Giải Viện trưởng KISA | [Nhà đầu tư cần nguyên tắc, không phải mã cổ phiếu](https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/) | Đa dạng hóa, robot phóng viên và bất ngờ lợi nhuận, ba nguyên tắc đầu tư, công thức doanh thu |
 | 04 | 2016.11 생생임산물 가격정보 활용 아이디어 공모전 | Giải Viện trưởng Viện Phát triển Lâm nghiệp | [Giá hạt dẻ tăng thì điện thoại nông dân kêu trước](https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/) | Biểu đồ màn hình đầu, thông báo đường trung bình động, tương quan trễ với từ khóa tìm kiếm |
@@ -487,5 +487,5 @@ ahns_rewards_lab/
 
 ## Người làm
 
-Bài viết · Ahn Sangsun (Giám đốc điều hành (주)M-Robo) · https://www.ahnboat.xyz · https://www.m-robo.com
+Tác giả · Ahn Sangsun (Giám đốc điều hành M-Robo) · https://www.ahnboat.xyz · https://www.m-robo.com
 Hình nhân vật: bộ nhân vật phòng thí nghiệm (fruitfly-lab-expressions)

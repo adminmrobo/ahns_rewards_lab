@@ -40,13 +40,13 @@ function mount(){if(document.getElementById('i18nSel'))return;
   b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>When the price of chestnuts jumps, farmers' phones ring first — Forest-product price alert bot Tree-Bot | Award work lab</title>
-<meta name="description" content="With lab members, we re-experiment with Tree-Bot, the entry by (Ltd.) M-Robo that won an award at the 2016 Fresh Forest Product Price Information Idea Contest (Director's Award, Korea Forest Promotion Institute). We put price information on the first screen, automatically notify surges and drops via SNS, and follow three improvements that read market trends from search-term big data.">
+<title>栗の値段が上がると農家のスマホが先に鳴る — 農林産物の価格アラートボット Tree-Bot | 受賞作研究室</title>
+<meta name="description" content="2016 生生林産物価格情報活用アイデア公募展（韓国林業振興院長賞）で賞を受けた(株)M-RoboのTree-Botを、研究室のみんなと再実験します。価格情報を最初の画面に出し、急騰・急落をSNSで自動で知らせ、検索語のビッグデータで市場の流れを読む3つの改善案をたどります。">
 <meta name="author" content="Ahn Sangsun">
 <meta name="ahnboat:skill" content="ai-lab-explainer-plain 1.6">
 <meta property="og:type" content="article">
-<meta property="og:title" content="When the price of chestnuts jumps, farmers' phones ring first — Award work lab">
-<meta property="og:description" content="First-screen price chart, automatic surge and drop alerts, market trends read from search terms. Tree-Bot, a 2016 contest award-winning idea for forest-product farmers.">
+<meta property="og:title" content="栗の値段が上がると農家のスマホが先に鳴る — 受賞作研究室">
+<meta property="og:description" content="最初の画面の価格チャート、急騰・急落の自動通知、検索語で読む市場の流れ。林産物農家のための2016公募展の受賞アイデア Tree-Bot。">
 <meta property="og:image" content="https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/assets/og/og_01.jpg">
 <meta property="og:url" content="https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.ja.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -306,42 +306,43 @@ footer h3{font-size:16px}
 <meta name="dcterms.isPartOf" content="受賞作研究室">
 <!-- /lab-kg:head -->
 <style id="kgx-light">.kgx .it .df,.kgx .todo li{color:#3d4a56!important}.kgx .path span.lim{border-color:#c9302c!important;color:#c9302c!important;background:#fcebea!important}.kgx pre.cite{background:#f6f8fa!important;color:#16212b!important}.kgx .say .who img{width:44px;height:44px;border-radius:10px}</style>
+
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
 <div id="prog" aria-hidden="true"></div>
 <nav class="top" aria-label="このページの目次">
-  <a class="logo" href="../index.html" title="Award work lab index">🏅 Award work lab 04</a>
-  <a class="n" href="#easy">3-line summary</a><a class="n" href="#why">Why</a><a class="n" href="#bigpic">Big picture</a><a class="n" href="#s1">① First screen</a><a class="n" href="#s2">② Auto alerts</a><a class="n" href="#s3">③ Search-term trends</a><a class="n" href="#duel">Duel</a><a class="n" href="#summary">Summary</a><a class="n" href="#kg">Knowledge index</a><a class="n" href="#export">Export</a>
+  <a class="logo" href="../index.html" title="受賞作研究室の一覧">🏅 受賞作研究室04</a>
+  <a class="n" href="#easy">3行要約</a><a class="n" href="#why">なぜ</a><a class="n" href="#bigpic">全体像</a><a class="n" href="#s1">① 最初の画面</a><a class="n" href="#s2">② 自動通知</a><a class="n" href="#s3">③ 検索語の流れ</a><a class="n" href="#duel">対決</a><a class="n" href="#summary">まとめ</a><a class="n" href="#kg">知識索引</a><a class="n" href="#export">セット</a>
 </nav>
 <span id="top"></span>
 <div class="cover" id="cover">
   <figure>
-    <img data-img="cover_01" src="assets/cover/cover_01.webp" width="1600" height="900" alt="Pixel-art cover: at a market in front of a chestnut and jujube grove, assistant Haru holds a phone showing a price alert, the professor points to a price chart on a blackboard, the abacus bot weighs a bag of chestnuts, and the fruit fly researcher inspects a search-term speech bubble with a magnifying glass">
+    <img data-img="cover_01" src="assets/cover/cover_01.webp" width="1600" height="900" alt="ドット絵の表紙：栗とナツメの林の前の市場で、助手のハルが価格アラートの出た携帯を持ち、博士が価格チャートの黒板を指し、アバボットが栗の袋の重さを量り、ショウジョウバエ研究員が検索語の吹き出しを虫眼鏡で見る場面">
   </figure>
-  <figcaption>Cover · Award work lab 04 — 2016 Fresh Forest Product Price Information Idea Contest · Director's Award, Korea Forest Promotion Institute</figcaption>
+  <figcaption>表紙 · 受賞作研究室04 — 2016 生生林産物価格情報活用アイデア公募展 · 韓国林業振興院長賞</figcaption>
 </div>
 <header class="hero" id="hero">
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <span class="kicker">Award work lab 04 · 2016 Fresh Forest Product Price Information Idea Contest</span>
-      <h1>When chestnut prices jump,<br>farmers' phones ring first</h1>
-      <p class="qline">Even when good price information exists, if you must tap five times to see it, will busy farmers look at it?</p>
-      <p class="lead">The <span class="jt">Fresh Price</span> service of the Korea Forest Promotion Institute reports the market prices of <span class="jt">forest products</span> such as chestnuts, jujubes, and astringent persimmons. In 2016, the (Ltd.) M-Robo team looked at this service through the eyes of farmers who use it and proposed three improvements. The name is <b>Tree-Bot</b>. Following along, lab members receive alerts in a hypothetical marketplace and see them firsthand.</p>
+      <span class="kicker">受賞作研究室04 · 2016 生生林産物価格情報活用アイデア公募展</span>
+      <h1>栗の値段が上がると<br>農家のスマホが先に鳴る</h1>
+      <p class="qline">良い価格情報があっても5回押さないと見られないなら、忙しい農家はその情報を見るでしょうか？</p>
+      <p class="lead">韓国林業振興院の<span class="jt">生生価格</span>サービスは、栗・ナツメ・渋柿のような<span class="jt">林産物</span>の相場を知らせます。2016年、(株)M-Roboチームはこのサービスを使う農家の目から見直し、3つの改善を提案しました。名前は<b>Tree-Bot</b>。研究室のみんなと仮想の市場で実際にアラートを受け取りながらたどります。</p>
     </div>
-    <canvas class="pixelart" id="heroCv" height="300" aria-label="Pixel art: a price-alert speech bubble rising above a chestnut grove"></canvas>
+    <canvas class="pixelart" id="heroCv" height="300" aria-label="ドット絵：栗の林の上に価格アラートの吹き出しが浮かぶ場面"></canvas>
   </div>
   <div class="wrap">
-    <p class="award">🏅 Director's Award, Korea Forest Promotion Institute · 2016.11</p>
+    <p class="award">🏅 韓国林業振興院長賞 · 2016.11</p>
     <div class="kpis">
-      <div class="kpi a"><b>2 criteria</b><span>Diagnostic frame from the source — information accessibility (is it easy to use?), information richness (does it provide enough information?)</span></div>
-      <div class="kpi g"><b>3 solutions</b><span>First-screen price chart · automatic SNS alerts for surges and drops · market trends read from search terms</span></div>
-      <div class="kpi m"><b>0 KRW</b><span>New app development cost — uses SNS farmers already use instead of a dedicated app</span></div>
-      <div class="kpi r"><b>21 slides</b><span>Contest presentation material — the source of this page<sup>[1]</sup></span></div>
+      <div class="kpi a"><b>2つの基準</b><span>原資料の診断の枠 — 情報へのアクセス（使いやすいか）、情報の充実性（十分に提供するか）</span></div>
+      <div class="kpi g"><b>3つの解決策</b><span>最初の画面の価格チャート · 急騰・急落のSNS通知 · 検索語で読む市場の流れ</span></div>
+      <div class="kpi m"><b>0ウォン</b><span>新しいアプリの開発費 — 専用アプリの代わりに、農家がすでに使うSNSを活用</span></div>
+      <div class="kpi r"><b>21枚</b><span>公募展の発表資料 — このページの原資料<sup>[1]</sup></span></div>
     </div>
     <div class="say" data-who="doc">
       <img class="who" data-who="doc" data-mood="doc_front" alt="" aria-hidden="true">
-      <div class="bub"><b class="name">博士</b><p>The source's first sentence is "The users of Fresh Price are forest-product farmers." Good service improvement always starts with "who uses it." All prices shown today are hypothetical examples.</p></div>
+      <div class="bub"><b class="name">博士</b><p>原資料の最初の文は「生生価格の利用者は林産物の生産農家です」です。良いサービスの改善は、いつも「誰が使うのか」から始まります。今日出てくる価格はすべて仮想の例示です。</p></div>
     </div>
   </div>
 </header>
@@ -350,15 +351,15 @@ footer h3{font-size:16px}
   <div class="easy">
     <h2>初めての方へ — このページを3行で</h2>
     <ol>
-      <li><b>What</b> — We look at three ways to change a public price service so farmers can use it more easily and more fully.</li>
-      <li><b>Why it matters</b> — Without knowing market prices, farmers end up selling at the price middlemen offer. The source said Fresh Price is a service that realizes "fair-price trading" for forest products.</li>
-      <li><b>In the field</b> — Farmers can decide when to ship, agencies can set alert thresholds, and local governments can track market trends using these methods.</li>
+      <li><b>何を</b> — 公共の価格情報サービスを、農家がより簡単に、より充実して使えるよう直す3つの方法を見ます。</li>
+      <li><b>なぜ大切か</b> — 相場を知らないと、仲買人が提示する値段で売ることになります。原資料は、生生価格が「林産物の適正価格取引」を実現するサービスだと述べました。</li>
+      <li><b>現場では</b> — 農家は出荷の時期を、機関は通知の基準を、自治体は市場の動向をこの方法で決めることができます。</li>
     </ol>
     <p class="small" style="margin:10px 0 0">コードや数式は知らなくても大丈夫です。下線の引かれた言葉を押すと意味が出てきます。</p>
     <details><summary>英語の略語の説明（押して開く）</summary>
       <ul class="small">
-        <li><b>SNS</b> (Social Network Service) — communication services people already use, such as KakaoTalk, Twitter, and Facebook.</li>
-        <li><b>Bot</b> — a program that does set tasks automatically. Tree-Bot watches prices, writes alert messages, and sends them.</li>
+        <li><b>SNS</b>（Social Network Service） — カカオトーク・ツイッター・フェイスブックのように、人々がすでに使う交流サービス。</li>
+        <li><b>Bot</b> — 決まった仕事を自動でこなすプログラム。Tree-Botは価格を見て通知の文を書き、送ります。</li>
       </ul>
     </details>
   </div>
@@ -368,44 +369,44 @@ footer h3{font-size:16px}
   <h2>今日の研究室のメンバー</h2>
   <div class="cast">
     <div class="c"><img data-who="doc" data-mood="doc_board" alt="" aria-hidden="true"><b style="color:var(--c-doc)">博士</b><span class="small">説明と判定。結論はデータどおり。</span></div>
-    <div class="c"><img data-who="asst" data-mood="asst_smile" alt="" aria-hidden="true"><b style="color:var(--c-asst)">Assistant Haru</b><span class="small">Runs experiments and reports numbers. Today also plays a chestnut farmer.</span></div>
-    <div class="c"><img data-who="fly" data-mood="fly_magnify" alt="" aria-hidden="true"><b style="color:var(--c-fly)">Fruit Fly Researcher</b><span class="small">Doubts everything first. "If searches rise, do prices really go up?"</span></div>
-    <div class="c"><img data-who="robo" data-mood="robo_smile" alt="" aria-hidden="true"><b style="color:var(--c-robo)">Abacus Bot</b><span class="small">Loves quick conclusions. "Yesterday's price is tomorrow's price!"</span></div>
+    <div class="c"><img data-who="asst" data-mood="asst_smile" alt="" aria-hidden="true"><b style="color:var(--c-asst)">助手のハル</b><span class="small">実験の進行と数字の発表。今日は栗農家の役もします。</span></div>
+    <div class="c"><img data-who="fly" data-mood="fly_magnify" alt="" aria-hidden="true"><b style="color:var(--c-fly)">ショウジョウバエ研究員</b><span class="small">まずは疑います。「検索が増えたら本当に値段は上がる？」</span></div>
+    <div class="c"><img data-who="robo" data-mood="robo_smile" alt="" aria-hidden="true"><b style="color:var(--c-robo)">アバボット</b><span class="small">素早い結論が好きです。「昨日の値段が明日の値段！」</span></div>
   </div>
-  <p class="small muted">How to use this page: tap the underlined words for definitions; move the buttons and bars in the experiment boxes to change the picture. Numbers in pictures with the yellow <span class="stamp">Explanatory model</span> stamp are example values showing the principle, not real market prices.</p>
+  <p class="small muted">このページの使い方：下線の単語を押すと意味の説明、実験の箱のボタンとバーを動かすと図が変わります。黄色いスタンプ <span class="stamp">説明用モデル</span> が付いた図の数字は、実際の相場ではなく原理を示す例示値です。</p>
 </div></section>
 
 <section id="why"><div class="wrap">
-  <h2>Why forest-product price information?</h2>
+  <h2>なぜ林産物の価格情報か</h2>
   <div class="steps">
-    <div><b class="n">1</b><b>The key to fair-price trading</b><p>Chestnuts, jujubes, and astringent persimmons all come out at once each season, and prices swing greatly. Farmers who know the market price and farmers who don't sell the same goods at different prices.</p></div>
-    <div><b class="n">2</b><b>It exists but isn't visible</b><p>The source diagnosed Fresh Price on two criteria: <b>information accessibility</b> (is it convenient to use?) and <b>information richness</b> (does it provide enough information?). Both had room to grow.</p></div>
-    <div><b class="n">3</b><b>Apps are expensive</b><p>Even if you want to offer price alerts like shopping or stock apps, dedicated app development costs are a burden. The source wrote "but app development costs…" and answered by proposing the use of existing SNS.</p></div>
+    <div><b class="n">1</b><b>適正価格取引のカギ</b><p>栗・ナツメ・渋柿は季節ごとに一度に出回り、値段が大きく揺れます。相場を知っている農家と知らない農家は、同じ品物を違う値段で売ります。</p></div>
+    <div><b class="n">2</b><b>あるのに見えない</b><p>原資料は生生価格を2つの基準で診断しました。<b>情報へのアクセス</b>（利用が便利か）と<b>情報の充実性</b>（十分な情報を提供するか）。どちらももっと伸ばす余地がありました。</p></div>
+    <div><b class="n">3</b><b>アプリは高い</b><p>ショッピングや株のアプリのように価格通知をしたくても、専用アプリの開発費が負担です。原資料は「でもアプリの開発費が…」と書き、既存のSNSを使うという答えを出しました。</p></div>
   </div>
-  <div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="asst_report" alt="" aria-hidden="true"><div class="bub"><b class="name">助手ハル</b><p>Today I play a chestnut farmer. I harvest at dawn and spend the day sorting, so I have no time to check price sites!</p></div></div>
+  <div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="asst_report" alt="" aria-hidden="true"><div class="bub"><b class="name">助手ハル</b><p>今日私は栗農家の役です。明け方に収穫して、昼は選別で忙しくて価格サイトを見る時間がないんです！</p></div></div>
 </div></section>
 
 <section id="bigpic"><div class="wrap">
-  <h2>The big picture — three problems, three solutions</h2>
-  <p>The source paired problems and solutions and repeated them three times. The first two raise <b>information accessibility</b>; the last raises <b>information richness</b>.</p>
-  <div class="cwrap"><canvas id="cvBig" height="300" aria-label="Flow diagram: Fresh Price data split into three streams — first-screen chart, automatic SNS alerts, and search-term market trends — reaching farmers"></canvas></div>
+  <h2>全体像 — 問題3つ、解決3つ</h2>
+  <p>原資料は問題（Problem）と解決（Solution）を組み合わせて、3回繰り返しました。最初の2つは<b>情報へのアクセス</b>、最後の1つは<b>情報の充実性</b>を伸ばします。</p>
+  <div class="cwrap"><canvas id="cvBig" height="300" aria-label="生生価格のデータが、最初の画面のチャート、SNSの自動通知、検索語の市場の流れの3つに分かれて農家に届く流れ図"></canvas></div>
   <div class="tw"><table class="tb">
-    <tr><th>Source problem</th><th>Source solution</th><th>What it raises</th><th>扱う段階</th></tr>
-    <tr><td>#1 The price information users want differs from the Fresh Price screen</td><td>Forest-product price chart right on the first screen</td><td>情報の接近性</td><td>①</td></tr>
-    <tr><td>#2 Users want automatic surge and drop alerts, but app development costs…</td><td>Use existing SNS channels with robot journalism</td><td>情報の接近性</td><td>②</td></tr>
-    <tr><td>#3 Users want price outlooks but these are very hard</td><td>Market trends from social big data (search terms)</td><td>情報の忠実性</td><td>③</td></tr>
+    <tr><th>Source problem</th><th>Source solution</th><th>伸ばすもの</th><th>扱う段階</th></tr>
+    <tr><td>#1 利用者の望む価格情報と生生価格の画面が違う</td><td>すぐ最初の画面に林産物の価格チャート</td><td>情報の接近性</td><td>①</td></tr>
+    <tr><td>#2 利用者は急騰・急落の自動通知を望む、でもアプリの開発費が…</td><td>ロボットジャーナリズムで既存のSNSチャンネルを活用</td><td>情報の接近性</td><td>②</td></tr>
+    <tr><td>#3 利用者は価格の見通しを望むが、とても難しい</td><td>ソーシャルのビッグデータ（検索語）で市場の動向情報</td><td>情報の忠実性</td><td>③</td></tr>
   </table></div>
-  <p class="where">Previous concept: collecting prices and publishing them → <b>this page</b>: getting prices to users → next concept: delivering public knowledge via SNS bots and chatbots (<a href="../05_uos_ip_service/">Award work 05</a>)</p>
+  <p class="where">前の概念：価格を集めて公開する → <b>このページ</b>：価格を利用者に届かせる → 次の概念：公共の知識をSNSボットとチャットボットで伝える（<a href="../05_uos_ip_service/">受賞作05</a>）</p>
 </div></section>
 
 <!-- ① -->
 <section id="s1"><div class="wrap">
-  <div class="stage-h"><span class="hex">1</span><h2>Bring prices to the first screen</h2></div>
-  <div class="tags"><span class="tag m">Method: reduce taps</span><span class="tag d">Everyday: a weather app's first screen</span></div>
-  <div class="say" data-who="doc"><img class="who" data-who="doc" data-mood="doc_think" alt="" aria-hidden="true"><div class="bub"><b class="name">博士</b><p>Field question. When you open a weather app, what appears first? Today's temperature. When you open a price service, what should appear first?</p></div></div>
+  <div class="stage-h"><span class="hex">1</span><h2>価格を最初の画面に出す</h2></div>
+  <div class="tags"><span class="tag m">方法：押す回数を減らす</span><span class="tag d">日常：天気アプリの最初の画面</span></div>
+  <div class="say" data-who="doc"><img class="who" data-who="doc" data-mood="doc_think" alt="" aria-hidden="true"><div class="bub"><b class="name">博士</b><p>現場の質問。天気アプリを開くと、最初に何が見えますか？今日の気温です。では、価格サービスを開いたら、最初に何が見えるべきでしょうか？</p></div></div>
   <div class="duo">
     <div class="whybox">
-      <h3>Why use this method (first-screen chart)?</h3>
+      <h3>なぜこの方法（最初の画面のチャート）を使うのか</h3>
       <p><b>問題状況</b> — 原資料は「利用者が求める価格情報」と「生生価格の価格情報」画面を並べて比較しました。農家が求めるのは自分の品目の現在の値と推移ですが、その画面にたどり着くまでには複数の段階を経る必要がありました。</p>
       <p><b>前の方法の限界</b> — 情報をメニューの中にうまく整理しておいても、探して入っていかなければならないと、忙しい利用者は見なくなります。</p>
       <p><b>解決策</b> — ナツメ・渋柿・栗のように多く検索される品目の価格チャートを、<b>すぐ最初の画面</b>に置きます。</p>

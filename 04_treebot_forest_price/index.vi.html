@@ -40,13 +40,13 @@ function mount(){if(document.getElementById('i18nSel'))return;
   b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>When chestnut prices jump, farmers' phones ring first — Forest product price alert bot Tree-Bot | Award work lab</title>
+<title>Khi giá hạt dẻ tăng, điện thoại nông dân reo trước — bot thông báo giá lâm sản Tree-Bot | Phòng lab tác phẩm đoạt giải</title>
 <meta name="description" content="Nhóm nghiên cứu lại thử nghiệm Tree-Bot của (주)M-Robo, đã đoạt giải tại cuộc thi ý tưởng ứng dụng thông tin giá lâm sản tươi sống 2016 (Giám đốc Cơ quan Thúc đẩy Lâm nghiệp Hàn Quốc). Chúng ta sẽ đi theo ba đề xuất cải tiến: đưa thông tin giá ra màn hình đầu tiên, tự động thông báo biến động tăng·giảm lên SNS, và đọc xu hướng thị trường bằng dữ liệu lớn từ từ khóa tìm kiếm.">
 <meta name="author" content="Ahn Sangsun">
 <meta name="ahnboat:skill" content="ai-lab-explainer-plain 1.6">
 <meta property="og:type" content="article">
-<meta property="og:title" content="When chestnut prices jump, farmers' phones ring first — Award work lab">
-<meta property="og:description" content="Price chart on the first screen, automatic spike/drop alerts, and market trends read from search keywords. Tree-Bot, a 2016 contest award-winning idea for forest product farmers.">
+<meta property="og:title" content="Khi giá hạt dẻ tăng, điện thoại nông dân reo trước — Phòng lab tác phẩm đoạt giải">
+<meta property="og:description" content="Biểu đồ giá trên màn hình đầu, thông báo tự động khi tăng·giảm mạnh, đọc dòng chảy thị trường qua từ khóa tìm kiếm. Tree-Bot là ý tưởng đoạt giải cuộc thi 2016 dành cho nông hộ lâm sản.">
 <meta property="og:image" content="https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/assets/og/og_01.jpg">
 <meta property="og:url" content="https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.vi.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -306,42 +306,43 @@ footer h3{font-size:16px}
 <meta name="dcterms.isPartOf" content="Phòng thí nghiệm giải thưởng">
 <!-- /lab-kg:head -->
 <style id="kgx-light">.kgx .it .df,.kgx .todo li{color:#3d4a56!important}.kgx .path span.lim{border-color:#c9302c!important;color:#c9302c!important;background:#fcebea!important}.kgx pre.cite{background:#f6f8fa!important;color:#16212b!important}.kgx .say .who img{width:44px;height:44px;border-radius:10px}</style>
+
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
 <div id="prog" aria-hidden="true"></div>
 <nav class="top" aria-label="Mục lục trang này">
-  <a class="logo" href="../index.html" title="Award work lab index">🏅 Award work lab 04</a>
-  <a class="n" href="#easy">3-line summary</a><a class="n" href="#why">Why</a><a class="n" href="#bigpic">Big picture</a><a class="n" href="#s1">① First screen</a><a class="n" href="#s2">② Auto alerts</a><a class="n" href="#s3">③ Search trends</a><a class="n" href="#duel">Duel</a><a class="n" href="#summary">Summary</a><a class="n" href="#kg">Knowledge index</a><a class="n" href="#export">Export</a>
+  <a class="logo" href="../index.html" title="Danh sách phòng lab tác phẩm">🏅 Phòng lab tác phẩm 04</a>
+  <a class="n" href="#easy">Tóm tắt 3 dòng</a><a class="n" href="#why">Vì sao</a><a class="n" href="#bigpic">Bức tranh lớn</a><a class="n" href="#s1">① Màn hình đầu</a><a class="n" href="#s2">② Thông báo tự động</a><a class="n" href="#s3">③ Dòng chảy từ khóa</a><a class="n" href="#duel">Đối đầu</a><a class="n" href="#summary">Tổng kết</a><a class="n" href="#kg">Chỉ mục tri thức</a><a class="n" href="#export">Gói xuất</a>
 </nav>
 <span id="top"></span>
 <div class="cover" id="cover">
   <figure>
-    <img data-img="cover_01" src="assets/cover/cover_01.webp" width="1600" height="900" alt="Pixel art cover: in a market in front of a chestnut and jujube grove, assistant Haru holds a phone showing a price alert, the professor points to a price chart on a blackboard, AbaBot counts the weight of chestnut sacks, and the Fruit Fly Researcher examines a search-keyword speech bubble with a magnifying glass">
+    <img data-img="cover_01" src="assets/cover/cover_01.webp" width="1600" height="900" alt="Bìa pixel art: ở chợ trước rừng hạt dẻ và táo tàu, trợ lý Haru cầm điện thoại có thông báo giá, giáo sư chỉ bảng biểu đồ giá, AbaBot đếm trọng lượng túi hạt dẻ, Nhà nghiên cứu Ruồi giấm soi bong bóng từ khóa tìm kiếm bằng kính lúp">
   </figure>
   <figcaption>Bìa · Phòng thí nghiệm đoạt giải 04 — Cuộc thi ý tưởng ứng dụng thông tin giá lâm sản tươi sống 2016 · Giải của Giám đốc Cơ quan Thúc đẩy Lâm nghiệp Hàn Quốc</figcaption>
 </div>
 <header class="hero" id="hero">
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <span class="kicker">Award work lab 04 · 2016 Fresh Forest Product Price Information Idea Contest</span>
-      <h1>When chestnut prices jump<br>farmers' phones ring first</h1>
-      <p class="qline">Even when good price information exists, if you have to tap five times to see it, will busy farmers look at it?</p>
-      <p class="lead">The Korea Forest Promotion Institute's <span class="jt">Fresh (Saengsaeng) Price</span> service reports prices of <span class="jt">forest products</span> such as chestnuts, jujubes and astringent persimmons. In 2016, the (M-Robo Co., Ltd.) team re-examined this service through the eyes of farmers who use it and proposed fixing three things. The name is <b>Tree-Bot</b>. Together with lab members, we follow along by receiving alerts in a virtual market.</p>
+      <span class="kicker">Phòng lab tác phẩm 04 · Cuộc thi ý tưởng ứng dụng thông tin giá lâm sản 2016</span>
+      <h1>Khi giá hạt dẻ tăng<br>điện thoại nông dân reo trước</h1>
+      <p class="qline">Nếu có thông tin giá tốt mà phải bấm năm lần mới thấy, thì nông dân bận rộn có xem không?</p>
+      <p class="lead">Dịch vụ <span class="jt">Sanggi Price</span> của Viện Phát triển Lâm nghiệp Hàn Quốc cho biết giá thị trường của <span class="jt">lâm sản</span> như hạt dẻ·táo tàu·hồng chát. Năm 2016, nhóm (주)M-Robo đã nhìn lại dịch vụ này bằng mắt của nông dân đang dùng và đề xuất sửa ba điểm. Tên là <b>Tree-Bot</b>. Cùng các thành viên phòng lab, chúng tôi nhận thông báo trong chợ ảo để đi theo.</p>
     </div>
-    <canvas class="pixelart" id="heroCv" height="300" aria-label="Pixel art: a price alert speech bubble floating above a chestnut grove"></canvas>
+    <canvas class="pixelart" id="heroCv" height="300" aria-label="Pixel art: cảnh bong bóng thông báo giá nổi lên phía trên rừng hạt dẻ"></canvas>
   </div>
   <div class="wrap">
-    <p class="award">🏅 Director's Award, Korea Forest Promotion Institute · 2016.11</p>
+    <p class="award">🏅 한국임업진흥원 원장상 · 2016.11</p>
     <div class="kpis">
-      <div class="kpi a"><b>2 criteria</b><span>The source's diagnostic frame — information accessibility (is it easy to use?), information richness (is enough information provided?)</span></div>
-      <div class="kpi g"><b>3 solutions</b><span>First-screen price chart · SNS auto alerts for spikes/drops · market trends read from search keywords</span></div>
-      <div class="kpi m"><b>0 KRW</b><span>New app development cost — uses SNS farmers already use instead of a dedicated app</span></div>
-      <div class="kpi r"><b>21 slides</b><span>Contest presentation — the source of this page<sup>[1]</sup></span></div>
+      <div class="kpi a"><b>2 tiêu chí</b><span>Khung chẩn đoán của tài liệu gốc — dễ tiếp cận (dễ dùng không), đầy đủ thông tin (cho đủ không)</span></div>
+      <div class="kpi g"><b>3 giải pháp</b><span>Biểu đồ giá ở màn hình đầu · Thông báo SNS tăng·giảm mạnh · Đọc dòng chảy thị trường qua từ khóa</span></div>
+      <div class="kpi m"><b>0 won</b><span>Chi phí phát triển ứng dụng mới — dùng SNS nông dân đã dùng thay vì app riêng</span></div>
+      <div class="kpi r"><b>21 trang</b><span>Tài liệu thuyết trình cuộc thi — tài liệu gốc của trang này<sup>[1]</sup></span></div>
     </div>
     <div class="say" data-who="doc">
       <img class="who" data-who="doc" data-mood="doc_front" alt="" aria-hidden="true">
-      <div class="bub"><b class="name">Tiến sĩ</b><p>The source's first sentence is "The users of Saengsaeng Price are forest product producing farmers." Good service improvements always start with "who uses it." All prices appearing today are hypothetical examples.</p></div>
+      <div class="bub"><b class="name">Tiến sĩ</b><p>Câu đầu tiên của tài liệu gốc là "Người dùng Sanggi Price là nông hộ sản xuất lâm sản". Cải tiến dịch vụ tốt luôn bắt đầu từ "ai dùng". Mọi giá trong bài hôm nay đều là ví dụ hư cấu.</p></div>
     </div>
   </div>
 </header>
@@ -350,15 +351,15 @@ footer h3{font-size:16px}
   <div class="easy">
     <h2>Dành cho người mới — trang này trong 3 dòng</h2>
     <ol>
-      <li><b>What</b> — We look at three ways to change a public price information service so that farmers can use it more easily and more fully.</li>
-      <li><b>Why it matters</b> — Without knowing market prices, farmers sell at whatever price middlemen offer. The source said Saengsaeng Price realizes "fair-price trading of forest products."</li>
-      <li><b>In the field</b> — Farmers can time their shipments, agencies can set alert thresholds, and local governments can read market trends with these methods.</li>
+      <li><b>Nội dung</b> — xem ba cách sửa dịch vụ thông tin giá công của nhà nước để nông dân dùng dễ hơn và đầy đủ hơn.</li>
+      <li><b>Vì sao quan trọng</b> — nếu không biết giá thị trường, người sẽ bán theo giá do thương lái đưa ra. Tài liệu gốc nói Sanggi Price là dịch vụ thực hiện "giao dịch đúng giá" cho lâm sản.</li>
+      <li><b>Ngoài hiện trường</b> — nông dân có thể định thời điểm xuất hàng, cơ quan có thể định tiêu chí thông báo, chính quyền địa phương có thể nắm xu hướng thị trường bằng cách này.</li>
     </ol>
     <p class="small" style="margin:10px 0 0">Không cần biết mã hay công thức. Nhấn vào các từ gạch chân để xem nghĩa.</p>
     <details><summary>Chú giải viết tắt tiếng Anh (nhấn để mở)</summary>
       <ul class="small">
-        <li><b>SNS</b> (Social Network Service) — Communication services people already use, such as KakaoTalk, Twitter, and Facebook.</li>
-        <li><b>Bot</b> — A program that does a set job automatically. Tree-Bot reads prices, writes an alert message, and sends it.</li>
+        <li><b>SNS</b> (Social Network Service) — dịch vụ giao tiếp mà mọi người đã dùng như KakaoTalk, Twitter, Facebook.</li>
+        <li><b>Bot</b> — chương trình tự động làm việc đã định. Tree-Bot đọc giá rồi viết câu thông báo và gửi đi.</li>
       </ul>
     </details>
   </div>
@@ -368,44 +369,44 @@ footer h3{font-size:16px}
   <h2>Thành viên phòng thí nghiệm hôm nay</h2>
   <div class="cast">
     <div class="c"><img data-who="doc" data-mood="doc_board" alt="" aria-hidden="true"><b style="color:var(--c-doc)">Tiến sĩ</b><span class="small">Giải thích và phán quyết. Kết luận theo dữ liệu.</span></div>
-    <div class="c"><img data-who="asst" data-mood="asst_smile" alt="" aria-hidden="true"><b style="color:var(--c-asst)">Assistant Haru</b><span class="small">Runs the experiment and announces the numbers. Today also plays the role of a chestnut farmer.</span></div>
-    <div class="c"><img data-who="fly" data-mood="fly_magnify" alt="" aria-hidden="true"><b style="color:var(--c-fly)">Fruit Fly Researcher</b><span class="small">Doubts everything first. "Do prices really go up when searches increase?"</span></div>
-    <div class="c"><img data-who="robo" data-mood="robo_smile" alt="" aria-hidden="true"><b style="color:var(--c-robo)">AbaBot</b><span class="small">Likes quick conclusions. "Yesterday's price is tomorrow's price!"</span></div>
+    <div class="c"><img data-who="asst" data-mood="asst_smile" alt="" aria-hidden="true"><b style="color:var(--c-asst)">Trợ lý Haru</b><span class="small">Tiến hành thí nghiệm và công bố số liệu. Hôm nay cũng đóng vai nông dân hái hạt dẻ.</span></div>
+    <div class="c"><img data-who="fly" data-mood="fly_magnify" alt="" aria-hidden="true"><b style="color:var(--c-fly)">Nhà nghiên cứu Ruồi giấm</b><span class="small">Trước hết nghi ngờ. "Tìm kiếm tăng thì giá có thật sự tăng không?"</span></div>
+    <div class="c"><img data-who="robo" data-mood="robo_smile" alt="" aria-hidden="true"><b style="color:var(--c-robo)">AbaBot</b><span class="small">Thích kết luận nhanh. "Giá hôm qua là giá ngày mai!"</span></div>
   </div>
-  <p class="small muted">How to use this page: tap underlined words for explanations; move the buttons and bars in the experiment box to change the picture. Numbers in pictures marked with the yellow stamp <span class="stamp">Illustrative model</span> are example values showing a principle, not actual market prices.</p>
+  <p class="small muted">Cách dùng trang này: bấm vào từ gạch chân để xem giải nghĩa, di chuyển nút và thanh trong hộp thí nghiệm để hình thay đổi. Số trong hình có con dấu vàng <span class="stamp">Mô hình minh họa</span> là giá trị ví dụ để minh họa nguyên lý, không phải giá thực tế.</p>
 </div></section>
 
 <section id="why"><div class="wrap">
-  <h2>Why forest product price information</h2>
+  <h2>Tại sao là thông tin giá lâm sản</h2>
   <div class="steps">
-    <div><b class="n">1</b><b>The key to fair-price trading</b><p>Chestnuts, jujubes and astringent persimmons all come out at once each season, and prices swing widely. Farmers who know the market price and those who don't sell the same goods at different prices.</p></div>
-    <div><b class="n">2</b><b>It exists but you can't see it</b><p>The source diagnosed Saengsaeng Price on two criteria: <b>information accessibility</b> (is it convenient to use?) and <b>information richness</b> (does it provide enough information?). Both had room to grow.</p></div>
-    <div><b class="n">3</b><b>Apps are expensive</b><p>Even if you want to give price alerts like shopping or stock apps, the dedicated app development cost is a burden. The source wrote "but app development costs…" and answered by proposing the use of existing SNS.</p></div>
+    <div><b class="n">1</b><b>Chìa khóa giao dịch đúng giá</b><p>Hạt dẻ, táo tàu và hồng chát đều ra vụ cùng một lúc và giá dao động mạnh. Nông dân biết giá sẽ bán đúng giá, còn người không biết thì bán cùng món hàng với giá khác.</p></div>
+    <div><b class="n">2</b><b>Có đấy nhưng không thấy</b><p>Tài liệu gốc chẩn đoán hai tiêu chí cho Sinh Sinh Giá. <b>Khả năng tiếp cận thông tin</b> (có dễ dùng không) và <b>độ đầy đủ thông tin</b> (có cung cấp đủ thông tin không). Cả hai đều còn chỗ để nâng cao.</p></div>
+    <div><b class="n">3</b><b>Apps are expensive</b><p>Dù muốn gửi thông báo giá như ứng dụng mua sắm hay chứng khoán, chi phí phát triển ứng dụng riêng là gánh nặng. Tài liệu gốc viết "nhưng chi phí phát triển ứng dụng…" và đề xuất dùng mạng xã hội sẵn có.</p></div>
   </div>
-  <div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="asst_report" alt="" aria-hidden="true"><div class="bub"><b class="name">Trợ lý Haru</b><p>Today I'm playing a chestnut farmer. I harvest at dawn and sort all day, so I have no time to look at price sites!</p></div></div>
+  <div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="asst_report" alt="" aria-hidden="true"><div class="bub"><b class="name">Trợ lý Haru</b><p>Hôm nay tôi đóng vai nông dân hạt dẻ. Sáng thu hoạch, ban ngày phân loại nên không có thời gian xem trang giá!</p></div></div>
 </div></section>
 
 <section id="bigpic"><div class="wrap">
-  <h2>Big picture — three problems, three solutions</h2>
-  <p>The source repeated problem and solution pairs three times. The first two raise <b>information accessibility</b>; the last raises <b>information richness</b>.</p>
-  <div class="cwrap"><canvas id="cvBig" height="300" aria-label="Flow diagram: Saengsaeng Price data splits into three streams that reach farmers — first-screen chart, SNS auto alerts, and search-keyword market trends"></canvas></div>
+  <h2>Bức tranh lớn — ba vấn đề, ba giải pháp</h2>
+  <p>Tài liệu gốc ghép vấn đề (Problem) và giải pháp (Solution) thành cặp và lặp lại ba lần. Hai cặp đầu nâng <b>khả năng tiếp cận thông tin</b>, cặp cuối nâng <b>độ đầy đủ thông tin</b>.</p>
+  <div class="cwrap"><canvas id="cvBig" height="300" aria-label="Sơ đồ luồng: dữ liệu giá Sinh Sinh Giá đi đến nông dân qua ba nhánh: biểu đồ ở màn hình đầu, thông báo tự động trên mạng xã hội và xu hướng thị trường từ từ khóa tìm kiếm."></canvas></div>
   <div class="tw"><table class="tb">
     <tr><th>Source problem</th><th>Source solution</th><th>What it raises</th><th>Giai đoạn xử lý</th></tr>
-    <tr><td>#1 The price information users want differs from how Saengsaeng Price is displayed</td><td>A forest product price chart right on the first screen</td><td>Tiếp cận thông tin</td><td>①</td></tr>
-    <tr><td>#2 Users want automatic alerts for spikes and drops, but app development costs…</td><td>Use existing SNS channels via robo-journalism</td><td>Tiếp cận thông tin</td><td>②</td></tr>
-    <tr><td>#3 Users want price outlooks, but these are very hard</td><td>Market trends from social big data (search keywords)</td><td>Độ đầy đủ thông tin</td><td>③</td></tr>
+    <tr><td>#1 Màn hình có thông tin giá người dùng cần khác với Sinh Sinh Giá</td><td>Đưa ngay biểu đồ giá lâm sản lên màn hình đầu</td><td>Tiếp cận thông tin</td><td>①</td></tr>
+    <tr><td>#2 Người dùng muốn thông báo tăng giảm tự động, nhưng chi phí phát triển ứng dụng…</td><td>Dùng kênh mạng xã hội sẵn có bằng robot tin tức</td><td>Tiếp cận thông tin</td><td>②</td></tr>
+    <tr><td>#3 Người dùng muốn dự báo giá nhưng rất khó</td><td>Thông tin xu hướng thị trường từ dữ liệu lớn mạng xã hội (từ khóa tìm kiếm)</td><td>Độ đầy đủ thông tin</td><td>③</td></tr>
   </table></div>
-  <p class="where">Previous concept: collecting prices and making them public → <b>this page</b>: getting prices to users → next concept: delivering public knowledge through SNS bots and chatbots (<a href="../05_uos_ip_service/">Award work 05</a>)</p>
+  <p class="where">Khái niệm trước: gom giá và công khai → <b>trang này</b>: đưa giá đến người dùng → khái niệm sau: đưa tri thức công cộng qua robot mạng xã hội và chatbot (<a href="../05_uos_ip_service/">Tác phẩm 05</a>)</p>
 </div></section>
 
 <!-- ① -->
 <section id="s1"><div class="wrap">
-  <div class="stage-h"><span class="hex">1</span><h2>Bring the price to the first screen</h2></div>
-  <div class="tags"><span class="tag m">Method: reducing the number of taps</span><span class="tag d">Everyday: the weather app's first screen</span></div>
-  <div class="say" data-who="doc"><img class="who" data-who="doc" data-mood="doc_think" alt="" aria-hidden="true"><div class="bub"><b class="name">Tiến sĩ</b><p>Field question: when you open a weather app, what appears first? Today's temperature. When you open a price service, what should appear first?</p></div></div>
+  <div class="stage-h"><span class="hex">1</span><h2>Đưa giá lên màn hình đầu</h2></div>
+  <div class="tags"><span class="tag m">Cách làm: giảm số lần nhấn</span><span class="tag d">Đời thường: màn hình đầu ứng dụng thời tiết</span></div>
+  <div class="say" data-who="doc"><img class="who" data-who="doc" data-mood="doc_think" alt="" aria-hidden="true"><div class="bub"><b class="name">Tiến sĩ</b><p>Câu hỏi thực tế: khi mở ứng dụng thời tiết, bạn thấy gì trước? Nhiệt độ hôm nay. Khi mở dịch vụ giá, điều gì nên hiện ra trước?</p></div></div>
   <div class="duo">
     <div class="whybox">
-      <h3>Why this method (first-screen chart)?</h3>
+      <h3>Vì sao dùng cách này (biểu đồ ở màn hình đầu)</h3>
       <p><b>Vấn đề</b> — Dữ liệu gốc so sánh hai màn hình "thông tin giá mà người dùng muốn" và "thông tin giá của Saengsaeng-gaegyeok". Thứ nông hộ cần là giá hiện tại và xu hướng của mặt hàng mình, nhưng để tới được màn hình đó phải qua nhiều bước.</p>
       <p><b>Giới hạn của cách trước</b> — Dù sắp xếp thông tin gọn gàng trong menu, người bận rộn vẫn ít xem nếu phải tự tìm vào.</p>
       <p><b>Giải pháp</b> — Đặt ngay biểu đồ giá của các mặt hàng được tìm nhiều như hồng, hồng vỏ chát, hạt dẻ lên <b>màn hình đầu tiên</b>.</p>
@@ -661,8 +662,8 @@ footer h3{font-size:16px}
 <footer id="footer"><div class="wrap">
   <h3>Nguồn</h3>
   <ol class="small">
-    <li>Nguồn dữ liệu: (주)M-Robo, Tài liệu thuyết trình cuộc thi ý tưởng ứng dụng thông tin giá nông sản tươi sống 「Tree-Bot」 (2016, 21 trang). Đã dịch các vấn đề #1~#3 và giải pháp #1~#3, chẩn đoán khả năng tiếp cận và độ trung thực của thông tin, cùng ví dụ về cách sử dụng SNS và báo chí robot (tin chứng khoán và động đất).</li>
-    <li>Lịch sử phát triển trích từ bài thuyết trình gọi vốn của (주)M-Robo (2017) (#4 Quake-Bot, #7 Tree-Bot). Tên và ngày các giải thưởng theo danh sách trên trang giới thiệu tác giả (adminmrobo.github.io/who_am_i).</li>
+    <li>Tài liệu gốc: M-Robo Co., Ltd., 「Tree-Bot」 tài liệu thuyết trình cuộc thi ý tưởng ứng dụng thông tin giá lâm sản tươi (2016, 21 trang). Gồm vấn đề #1~#3 và giải pháp #1~#3, chẩn đoán khả năng tiếp cận·độ đầy đủ của thông tin, ví dụ ứng dụng SNS và báo chí robot (tin chứng khoán·động đất).</li>
+    <li>Lịch sử phát triển trong buổi thuyết trình kế hoạch kinh doanh của M-Robo Co., Ltd. (2017) (#4 Quake-Bot, #7 Tree-Bot). Tên giải thưởng và ngày tháng theo danh sách giải thưởng ở trang giới thiệu tác giả (adminmrobo.github.io/who_am_i).</li>
     <li>Saengsaeng-gaegyeok: dịch vụ thông tin giá lâm sản do Viện Phát triển Lâm nghiệp Hàn Quốc vận hành (theo mô tả dữ liệu gốc).</li>
   </ol>
   <h3>Giá trị ví dụ · những thứ là mô hình minh họa</h3>
@@ -671,7 +672,7 @@ footer h3{font-size:16px}
     <li>Nội dung thực tế: lịch sử giải thưởng, khung chẩn đoán và ba giải pháp của dữ liệu gốc, mặt hàng mục tiêu (hồng, hồng vỏ chát, hạt dẻ), chính sách sử dụng SNS.</li>
   </ul>
   <p class="small">Trang này là bản dựng lại để giáo dục từ ý tưởng cuộc thi năm 2016. Vui lòng kiểm tra giá lâm sản thực tế trên dịch vụ chính thức của Viện Phát triển Lâm nghiệp Hàn Quốc.</p>
-  <p><b>Written by Ahn Sangsun (CEO, M-Robo)</b> · <a href="https://www.ahnboat.xyz">www.ahnboat.xyz</a> · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">About the author</a> · <a href="https://www.m-robo.com">www.m-robo.com</a></p>
+  <p><b>Viết bởi An Sangsun (Giám đốc M-Robo)</b> · <a href="https://www.ahnboat.xyz">www.ahnboat.xyz</a> · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">Giới thiệu tác giả</a> · <a href="https://www.m-robo.com">www.m-robo.com</a></p>
   <p class="small muted">Phòng thí nghiệm tác phẩm đoạt giải 04 · v1.0 · 2026-12-20 · Hình nhân vật: bộ nhân vật phòng thí nghiệm (fruitfly-lab-expressions)</p>
 </div></footer>
 <div id="tip" role="tooltip"></div>
